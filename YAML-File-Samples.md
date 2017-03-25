@@ -1,6 +1,6 @@
 # Simple 
 
-```
+```yaml
 scheme:
   kind: Book
 
@@ -22,7 +22,7 @@ Values in `entities` sections are the entities in datastore.
 
 # Detailed
 
-```
+```yaml
 scheme:
   namespace: production
   kind: Book
@@ -46,22 +46,22 @@ entities:
       ReviewedAt: "2015-02-24"
 ```
 
-### namespace
+### Namespace
 `namespace` in scheme section is the namespace of kind.
 
-### time-format and time-locale
+### Time Format and Locale
 `time-format` is format for parsing `datetime` value. This format is [golang time format](https://golang.org/pkg/time/#pkg-constants).
 
 `time-locale` is the locale of `datetime`.
 
-### `__key__`
+### Key
 `__key__` is a key of entity. 
   - if the value of `__key__` is string, it will be a key of Custom Name. 
   - if the value of `__key__` is integer, it will be a key of Numeric ID.
   - if the value of `__key__` is null or `__key__` is not exists, key will be automatically generated.
   - if the value of `__key__` is array like `[ Category, "ScienceFictionFantasy", SubCategory, "GeneticEngineering", Book, "1"]`, it will be a [Ancestor Paths](https://cloud.google.com/datastore/docs/concepts/entities#ancestor_paths).
 
-### `__current__`
+### Current Datetime
 `__current__` is a keyword of `dsio`. It is replaced by current datetime.
 
 ### Auto type detecting
@@ -72,7 +72,7 @@ entities:
 The values in `default` section are the default values of entities.
 You can override the default value by the value in `entities` section.
 
-```
+```yaml
 scheme:
   kind: Book
 
@@ -95,7 +95,7 @@ entities:
 # Define Types In Scheme Section
 
 The types of properties can be specified in scheme section.
-```
+```yaml
 scheme:
   kind: Book
   properties:
@@ -129,7 +129,7 @@ entities:
 # Directly Specified Types
 
 The types of properties can be specified in entities section.
-```
+```yaml
 scheme:
   kind: Book
 
@@ -186,7 +186,7 @@ entities:
 ```
 
 # The order of detecting typs
-```
+```yaml
 scheme:
   kind: Book
   properties:
@@ -205,6 +205,5 @@ The order of detecting types is `Directly Specified Types` > `Scheme Specified T
 - if `Directly Specified Types` exists (like `Sort`), `Scheme Specified Types` is ignored.
 - if `Directly Specified Types` is not exists, the type of value is detected in scheme section.
 - if `Directly Specified Types` and `Scheme Specified Types` are not exists, the type of value is automatically detected.
-
 
 
