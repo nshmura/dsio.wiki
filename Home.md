@@ -1,1 +1,1 @@
-Welcome to the dsio wiki!
+[YAML File Samples](https://github.com/nshmura/dsio/wiki/YAML-File-Samples)
