@@ -54,14 +54,14 @@ entities:
 
 `time-locale` is the locale of `datetime`.
 
-### __key__
+### `__key__`
 `__key__` is a key of entity. 
   - if the value of `__key__` is string, it will be a key of Custom Name. 
   - if the value of `__key__` is integer, it will be a key of Numeric ID.
   - if the value of `__key__` is null or `__key__` is not exists, key will be automatically generated.
   - if the value of `__key__` is array like `[ Category, "ScienceFictionFantasy", SubCategory, "GeneticEngineering", Book, "1"]`, it will be a [Ancestor Paths](https://cloud.google.com/datastore/docs/concepts/entities#ancestor_paths).
 
-### __current__
+### `__current__`
 `__current__` is a keyword of `dsio`. It is replaced by current datetime.
 
 ### Auto type detecting
