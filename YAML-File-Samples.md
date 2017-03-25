@@ -1,4 +1,4 @@
-# Simple1
+# Simple 
 
 ```
 scheme:
@@ -20,7 +20,7 @@ entities:
 ### entities
 Values in `entities` sections are the entities in datastore.
 
-# Simple2
+# Detailed
 
 ```
 scheme:
@@ -36,6 +36,7 @@ entities:
     Price: 15.27
     Public: true
     CreatedAt: "1952-01-01"
+    RegisteredAt: __current__
     Types: ["Hardcover", "PaperBack"]
     Info:
       Language: English
@@ -60,8 +61,35 @@ entities:
   - if the value of `__key__` is null or `__key__` is not exists, key will be automatically generated.
   - if the value of `__key__` is array like `[ Category, "ScienceFictionFantasy", SubCategory, "GeneticEngineering", Book, "1"]`, it will be a [Ancestor Paths](https://cloud.google.com/datastore/docs/concepts/entities#ancestor_paths).
 
+### __current__
+`__current__` is a keyword of `dsio`. It is replaced by current datetime.
+
 ### Auto type detecting
 `string`, `integer`, `foat`, `boolean`, `datetime`, `array`, `embed` types are automatically detected. But `key`, `geo`, `blob` types are not automatically detected.
+
+# Default Values
+
+The values in `default` section are the default values of entities.
+You can override the default value by the value in `entities` section.
+
+```
+scheme:
+  kind: Book
+
+default:
+  Public: false
+  RegisteredAt: "2017-01-01"
+
+entities:
+  - Title: "Brave New World"
+    Sort: 100
+    CreatedAt: "1932-01-01"
+
+  - Title: "The Old Man and the Sea"
+    Public: true
+    Sort: 200
+    CreatedAt: "1952-01-01"
+```
 
 
 # Define Types In Scheme Section
@@ -157,5 +185,26 @@ entities:
         __null__: null
 ```
 
-### The order of detecting typs
-`Directly Specified Types` > `Scheme Specified Types` > `Automatically Detected Types`
+# The order of detecting typs
+```
+scheme:
+  kind: Book
+  properties:
+    Title: string
+    Sort: int
+
+entities:
+  - Title: "Brave New World"
+    Sort: 
+      __int__: 100
+    CreatedAt:
+      __datetime__: "1932-01-01"
+```
+
+The order of detecting types is `Directly Specified Types` > `Scheme Specified Types` > `Automatically Detected Types`.
+- if `Directly Specified Types` exists (like `Sort`), `Scheme Specified Types` is ignored.
+- if `Directly Specified Types` is not exists, the type of value is detected in scheme section.
+- if `Directly Specified Types` and `Scheme Specified Types` are not exists, the type of value is automatically detected.
+
+
+
