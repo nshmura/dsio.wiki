@@ -1,3 +1,3 @@
-[CSV and TSV File Format](https://github.com/nshmura/dsio/wiki/CSV-and-TSV-File-Format)
+[CSV and TSV Format](https://github.com/nshmura/dsio/wiki/CSV-and-TSV-Format)
 
-[YAML File Format](https://github.com/nshmura/dsio/wiki/YAML-File-Format)
+[YAML Format](https://github.com/nshmura/dsio/wiki/YAML-Format)
