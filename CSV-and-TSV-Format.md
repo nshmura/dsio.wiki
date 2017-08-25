@@ -22,9 +22,7 @@ The first line is property names.
 ## Property Types
 The second line is property types.
 
-If `:noindex` is attached after type name, the field will not be indexed.
-
-Supported types: 
+All types are supported: 
 - `string`
 - `int`
 - `float`
@@ -32,15 +30,12 @@ Supported types:
 - `datatime`
 - `blob`
 - `null`
-
-Unsupported types: 
 - `geo`
 - `array`
 - `key`
 - `embed`
 
-In CSV format, all types are not supported.
-Please use YAML format for full support for types.
+If `:noindex` is attached after type name, the field will not be indexed.
 
 ## Entity Values
 The third line and blow lines are entities.
