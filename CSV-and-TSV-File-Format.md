@@ -30,8 +30,8 @@ Supported types:
 - `float`
 - `bool`
 - `datatime`
-- `null`
 - `blob`
+- `null`
 
 Unsupported types: 
 - `geo`
