@@ -24,7 +24,7 @@ Second line is property types.
 
 All types are supported: 
 
-| type        | detail           | e.g.  |
+| type        | detail           | value example  |
 | ------------- |:-------------|:-----|
 | `string`   |                             | "This is string" |
 | `int`      |                             | 100  |
@@ -46,8 +46,3 @@ If `:noindex` is attached after type name, the field will not be indexed.
 Third and blow lines are entities.
 
 `__current__` is replaced by current datetime in execution time.
-
-Supported datetime format:
-- `2006-01-02`
-- `2006-01-02T15:04:05Z`
-- `2006-01-02T15:04:05+07:00`
