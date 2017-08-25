@@ -3,7 +3,7 @@
 __key__,Title,Sort,CreatedAt,UpdatedAt
 string,string,int,datetime,datetime:noindex
 1,"Brave New World",100,"1932-01-01",__current__
-2,"The Old Man and the Sea",200,"1952-01-01T15:00:00Z09:00",__current__
+2,"The Old Man and the Sea",200,"1952-01-01T15:00:00+09:00",__current__
 ```
 
 ## Sample TSV File
@@ -11,7 +11,7 @@ string,string,int,datetime,datetime:noindex
 __key__	Title	Sort	CreatedAt	UpdatedAt
 string	string	int	datetime	datetime:noindex
 1	"Brave New World"	100	"1932-01-01"	__current__
-2	"The Old Man and the Sea"	200	"1952-01-01T15:00:00Z09:00"	__current__
+2	"The Old Man and the Sea"	200	"1952-01-01T15:00:00+09:00"	__current__
 ```
 
 ## Property Names
@@ -31,12 +31,12 @@ Supported types:
 - `bool`
 - `datatime`
 - `null`
+- `blob`
 
 Unsupported types: 
 - `geo`
 - `array`
 - `key`
-- `blob`
 - `embed`
 
 In CSV format, all types are not supported.
