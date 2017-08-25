@@ -1,3 +1,3 @@
-[YAML File Samples](https://github.com/nshmura/dsio/wiki/YAML-File-Samples)
+[YAML File Format](https://github.com/nshmura/dsio/wiki/YAML-File-Format)
 
-[CSV and TSV File Samples](https://github.com/nshmura/dsio/wiki/CSV-and-TSV-File-Samples)
+[CSV and TSV File Format](https://github.com/nshmura/dsio/wiki/CSV-and-TSV-File-Format)
