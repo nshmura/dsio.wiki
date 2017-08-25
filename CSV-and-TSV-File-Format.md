@@ -1,4 +1,4 @@
-## Sample CSV File
+## Sample CSV
 ```
 __key__,Title,Sort,CreatedAt,UpdatedAt
 string,string,int,datetime,datetime:noindex
@@ -6,7 +6,7 @@ string,string,int,datetime,datetime:noindex
 2,"The Old Man and the Sea",200,"1952-01-01T15:00:00+09:00",__current__
 ```
 
-## Sample TSV File
+## Sample TSV
 ```
 __key__	Title	Sort	CreatedAt	UpdatedAt
 string	string	int	datetime	datetime:noindex
