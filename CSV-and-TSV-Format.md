@@ -15,33 +15,39 @@ string	string	int	datetime	datetime:noindex
 ```
 
 ## Property Names
-The first line is property names.
+First line is property names.
 
 `__key__` is key value of entity.
 
 ## Property Types
-The second line is property types.
+Second line is property types.
 
 All types are supported: 
-- `string`
-- `int`
-- `float`
-- `bool`
-- `datatime`
-- `blob`
-- `null`
-- `geo`
-- `array`
-- `key`
-- `embed`
+
+| type        | detail           | e.g.  |
+| ------------- |:-------------|:-----|
+| `string`   |                             | "This is string" |
+| `int`      |                             | 100  |
+| `float`    |                             | 3.14 |
+| `bool`     | `true` or `false`           | true |
+| `datatime` | RFC 3339 formatted datetime | 2013-05-14T00:01:00.234Z |
+| `blob`     | base64 string               | iVBORw0KGgoAAAANSUhEUgAAAAEAA... |
+| `null`     |                             | null |
+| `geo`      | Geographical point          | "[""Hardcover"", ""PaperBack""]" |
+| `array`    |                             | "[51.507222, -0.1275]" |
+| `key`      |                             | "[""class"", ""HumanKind"", ""author"", ""Aldous Huxley""]" |
+| `embed`    |                             | "{""Language"": ""English"", ""Pages"": 128 }|
+
 
 If `:noindex` is attached after type name, the field will not be indexed.
 
-## Entity Values
-The third line and blow lines are entities.
+
+## Entities
+Third and blow lines are entities.
 
 `__current__` is replaced by current datetime in execution time.
 
 Supported datetime format:
 - `2006-01-02`
+- `2006-01-02T15:04:05Z`
 - `2006-01-02T15:04:05+07:00`
