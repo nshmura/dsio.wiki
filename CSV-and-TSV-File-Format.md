@@ -49,4 +49,4 @@ The third line and blow lines are entities.
 
 Supported datetime format:
 - `2006-01-02`
-- `2006-01-02T15:04:05Z07:00`
+- `2006-01-02T15:04:05+07:00`
